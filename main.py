@@ -15,7 +15,7 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 data = pd.read_csv("Housing.csv")
 
 print("HOUSE PRICE PREDICTION PROJECT")
-print("=" * 50)
+print("=" * 50) 
 
 print("\nDataset Shape:")
 print(data.shape)
