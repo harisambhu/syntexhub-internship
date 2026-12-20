@@ -27,7 +27,7 @@ def _to_dense(x):
 def load_data(path):
     """Load CSV file."""
     try:
-        return pd.read_csv(path)
+        return pd.read_csv(path) 
     except Exception as exc:
         print(f"Failed to read '{path}': {exc}")
         sys.exit(1)
